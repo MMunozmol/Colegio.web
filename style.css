@@ -1,0 +1,276 @@
+:root{
+    --primary:#00695c;
+    --secondary:#0f172a;
+    --light:#f8fafc;
+    --text:#475569;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:var(--light);
+    color:var(--text);
+    line-height:1.7;
+}
+
+header{
+    background:white;
+    border-top:5px solid var(--primary);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.logo h1{
+    color:var(--primary);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#1e293b;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:var(--primary);
+}
+
+.hero{
+    min-height:70vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:white;
+    color:var(--primary);
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    color:#0f172a;
+    margin-bottom:25px;
+}
+
+.bienvenida{
+    background:white;
+    text-align:center;
+}
+
+.contenido{
+    max-width:900px;
+    margin:auto;
+}
+
+.destacados{
+    background:#f1f5f9;
+}
+
+.destacados-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+    margin-top:40px;
+}
+
+.destacados-grid div{
+    padding:20px;
+}
+
+.destacados-grid h3{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+.mensaje-director{
+    background:white;
+}
+
+.director-box{
+    max-width:900px;
+    margin:auto;
+    border-left:6px solid var(--primary);
+    padding-left:30px;
+}
+
+.page-title{
+    text-align:center;
+    background:#f1f5f9;
+}
+
+.courses-section{
+    max-width:1100px;
+    margin:auto;
+}
+
+.courses-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+.courses-table thead{
+    background:var(--primary);
+    color:white;
+}
+
+.courses-table th{
+    padding:18px;
+    text-align:left;
+}
+
+.courses-table td{
+    padding:18px;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.courses-table tr:hover{
+    background:#f8fafc;
+}
+
+.news-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.news-item{
+    display:flex;
+    gap:30px;
+    padding:35px 0;
+    border-bottom:1px solid #dbeafe;
+}
+
+.news-date{
+    width:90px;
+    min-width:90px;
+    height:90px;
+    background:var(--primary);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-weight:bold;
+}
+
+.news-content h3{
+    margin-bottom:10px;
+    color:#0f172a;
+}
+
+.contact-section{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+}
+
+.contact-form{
+    background:white;
+    padding:30px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #cbd5e1;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:var(--primary);
+    color:white;
+    cursor:pointer;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h2{
+        font-size:2.2rem;
+    }
+
+    .contact-section{
+        grid-template-columns:1fr;
+    }
+
+    .news-item{
+        flex-direction:column;
+    }
+}
